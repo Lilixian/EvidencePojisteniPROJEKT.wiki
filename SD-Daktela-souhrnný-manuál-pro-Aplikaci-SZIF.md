@@ -132,7 +132,7 @@ Od 16.6.2025 Novinky k aplikaci (stručně):
 
 Případ žadatele z daktely, kdy po všech pokusech nešlo kalibrovat:
 
-- - Mobil měl zkalibrovaný, dělal osmičky, semafor zelený, spárování ok, signál ok a telefon taky. Stačilo to párkrát vypnout a zapnout + počkat na místě bez pohybu a bylo ok.
+- Mobil měl zkalibrovaný, dělal osmičky, semafor zelený, spárování ok, signál ok a telefon taky. Stačilo to párkrát vypnout a zapnout + počkat na místě bez pohybu a bylo ok.
 
 \-> chtít informaci o výrobci a modelu telefonu, kterého se to týká.
 
