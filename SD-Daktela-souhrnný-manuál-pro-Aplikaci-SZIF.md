@@ -202,6 +202,7 @@ Mobilní telefon při správném nastavení může k fotografii uložit informac
       - gyroskopem (ten není nutností, je jen doporučený – i bez něj lze pořizovat úkolové fotografie)
       - Povolená oprávnění na polohu a používání fotoaparátu
 
+
 _Info z podkladů SZIF:_
 
 - _Otázka: Je třeba v telefonu kompas či nikoliv?_
@@ -269,7 +270,8 @@ Nebo manuálně v obchodech Google Play či App Store
 - Při zjištění jakéhokoliv problému v aplikaci -> zkontrolovat na úvodní obrazovce modulu GTFoto Stav zařízení, kde jsou veškeré informace o stavu. Dále v Nastavení sekce Synchronizace – používání mob dat – ověřit, jaká je nastavená úroveň.
 - V případě, že nejsem schopen vyřešit požadavek, předám info do kanálu na Slacku.
 
-**Info jen pro nás, k doplnění kontextu**
+
+### **Info jen pro nás, k doplnění kontextu**
 
 Info z webu <https://szif.gov.cz/cs/ams-oranzovy-semafor>
 
