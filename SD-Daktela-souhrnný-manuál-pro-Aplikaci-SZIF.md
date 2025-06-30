@@ -111,7 +111,7 @@ Od 16.6.2025 Novinky k aplikaci (stručně):
 
 ![C:Snímek obrazovky 2025-06-24 103241.png](data:image)
 
-- Notifikace na email:
+\- Notifikace na email:
   - (info od p.Vlosinského #506)
     - Informaci o tom, že žadatel má plnit nějaký úkol, řeší systém AMS a ten notifikace na email posílá. Tedy o úkolu přijde notifikace dle mailu, který mají farmáři uveden v žádosti. Následně pak padají notifikace v telefonu jen těm, kterým je úkol směřován.
 - **Expirovaný** úkol může být:
