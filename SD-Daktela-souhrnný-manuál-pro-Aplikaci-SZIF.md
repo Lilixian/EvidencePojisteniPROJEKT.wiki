@@ -197,7 +197,7 @@ Mobilní telefon při správném nastavení může k fotografii uložit informac
 
 \-> mít mob.tlf. vybavený
 
-- - - fotoaparátem,
+      - fotoaparátem,
       - kompasem
       - gyroskopem (ten není nutností, je jen doporučený – i bez něj lze pořizovat úkolové fotografie)
       - Povolená oprávnění na polohu a používání fotoaparátu
