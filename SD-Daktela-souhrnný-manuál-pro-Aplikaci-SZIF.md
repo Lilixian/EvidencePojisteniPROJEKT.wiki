@@ -49,7 +49,7 @@ Zmeškaný hovor se musí buď zavolat zpět zákazníkovi nebo, pokud je s ním
 
 ![](data:image/png;) 
 
-**Na co se ptát uživatele:**
+### **Na co se ptát uživatele:**
 
 1) Používáte web (Portál AMS), mobilní web (Portál AMS) nebo mobilní app (SZIF)?
 
