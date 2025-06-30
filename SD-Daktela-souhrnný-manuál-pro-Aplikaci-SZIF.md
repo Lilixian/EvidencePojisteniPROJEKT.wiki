@@ -115,10 +115,11 @@ Od 16.6.2025 Novinky k aplikaci (stručně):
   - (info od p.Vlosinského #506)
     - Informaci o tom, že žadatel má plnit nějaký úkol, řeší systém AMS a ten notifikace na email posílá. Tedy o úkolu přijde notifikace dle mailu, který mají farmáři uveden v žádosti. Následně pak padají notifikace v telefonu jen těm, kterým je úkol směřován.
 
-\- Expirovaný úkol může být:
+- **Expirovaný** úkol může být:
   - **Bez fotek** – tzn., že se úkol přenese na inspektora (TI – terénní inspektor), žadatel už ho nevyřídí, ale může ho vidět ve Scoreboardu, ale fotky pořídí inspektor
   - **S fotkami, ale neodeslaný** – kontaktovat inspektora, který mu to zadal; a fotky by měly propadnout do SF
   - **Např. s čtyřmi požadavky, stihl pořídit jen 3** -> fotky se přesunou do SF a na SZIF přijde jen prázdný úkol s požadavky
+
 - **I bez připojení** mobilních dat lze fotit
   - Focení dle požadavku = navigace na bod focení, jen není vidět podkladová mapa, vše ostatní funguje (azimut, …)
 - **“Přesnost“** - v atributech fotografií
