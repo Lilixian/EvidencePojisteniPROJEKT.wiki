@@ -175,7 +175,7 @@ Takže je vhodné se na tohle zeptat, jestli používají soukromé mobilní za�
 - V případě, že budou chtít změnit termín splnění -> lze řešit přes tlačítko „Žádost o kontakt“ nebo do poznámky daného hovoru v issue zapsat info o JI, jaký úkol a označit pana Tomana ze SZIFu: @TomanV
 - Žadatel zaslal žádost o zpětné kontaktování, ale nikdo mě nekontaktoval –> zkontrolovat v databázi – Pavel B. nebo Lukáš.
 
-**FAQ** _z uživatelské příručky_
+### **FAQ** _z uživatelské příručky_
 
 - **K čemu je aplikace SZIF GTFoto** vlastně dobrá?
 
