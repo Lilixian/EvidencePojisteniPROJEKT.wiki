@@ -168,9 +168,9 @@ _(z našich údajů se nejčasteji vyskytuje u telefonů značky: Doogee, Samsun
   - Při použití VPN může docházet ke zpomalení přenosu dat mezi zařízením a serverem. VPN může také uplatňovat přísnější bezpečnostní pravidla – například povolovat pouze tzv. whitelisted URL adresy, tedy takové, které jsou předem schválené. Ostatní požadavky mohou být blokovány.  
         Další komplikace mohou nastat při zabezpečené komunikaci pomocí protokolů jako SSH nebo TLS – některé VPN mohou narušit výměnu bezpečnostních klíčů, což může způsobit selhání autentizace nebo samotného navázání spojení (např. handshake).
 
-Ve výsledku to nemusí být jen VPN, ale i podobně nakonfigurovaný firewall, který umožňuje komunikaci jen s určitými servery nebo adresami v síti.
+  - Ve výsledku to nemusí být jen VPN, ale i podobně nakonfigurovaný firewall, který umožňuje komunikaci jen s určitými servery nebo adresami v síti.
 
-Takže je vhodné se na tohle zeptat, jestli používají soukromé mobilní zařízení a síť + jestli nemají VPN či Firewall. V tabulce s audity jde potom vyhledat pomocí identifikace uživatele nebo uuid zařízení kdy a jak docházelo k pokusům o komunikaci se serverem/aplikací.
+  - Takže je vhodné se na tohle zeptat, jestli používají soukromé mobilní zařízení a síť + jestli nemají VPN či Firewall. V tabulce s audity jde potom vyhledat pomocí identifikace uživatele nebo uuid zařízení kdy a jak docházelo k pokusům o komunikaci se serverem/aplikací.
 
 - Pořízení fotografie pod jiným účte, než původně chtěl -> musí se to předat na SZIF, oni rozhodnou a upozornit uživatele, že to pravděpodobně bude muset nafotit znovu
 - Pořídit fotografii – není schopno určit lokalitu – může být tlf se špatným lokačním čipem, nebo krytem, který omezuje určení polohy, vedení vysokého napětí, …
