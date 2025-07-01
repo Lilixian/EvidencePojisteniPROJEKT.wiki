@@ -3,4 +3,4 @@
 ## SD podpora
 
 - [Infolinka](Home/Infolinka)
-- [SD - Daktela - přepojování hovorů na tel. SZIF podpory](./SD-Daktela-přepojení-na-SZIF) - přepojování hovorů na SZIF podporu, pokud se téma volajícího netýká GT Foto
+- [SD - Daktela - souhrnný manuál pro podporu Aplikace SZIF](./SD-Daktela-přepojení-na-SZIF) - hovor s uživatelem, na co se ptát, nejčastější řešené případy
