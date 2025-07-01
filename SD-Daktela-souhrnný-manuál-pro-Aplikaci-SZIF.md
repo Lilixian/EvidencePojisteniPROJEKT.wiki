@@ -174,6 +174,8 @@ _(z našich údajů se nejčasteji vyskytuje u telefonů značky: Doogee, Samsun
 - V případě, že budou chtít změnit termín splnění -> lze řešit přes tlačítko „Žádost o kontakt“ nebo do poznámky daného hovoru v issue zapsat info o JI, jaký úkol a označit pana Tomana ze SZIFu: @TomanV
 - Žadatel zaslal žádost o zpětné kontaktování, ale nikdo mě nekontaktoval –> zkontrolovat v databázi – Pavel B. nebo Lukáš.
 
+
+
 ### **FAQ** _z uživatelské příručky_
 
 - **K čemu je aplikace SZIF GTFoto** vlastně dobrá?
@@ -206,12 +208,14 @@ _Info z podkladů SZIF:_
 
 _Odpověď: Kompas a gyroskop nejsou nutnou součástí výbavy telefonu, aplikace dokáže pořizovat požadované fotografie v úkolu i bez nich._
 
-- Při otevření mob app se objeví nápis „Nedostatečná oprávnění“ a tlačítko „Udělit oprávnění“ nereaguje:
-  - Promazat cache (mezipaměť) aplikace : V Nastavení telefonu → Aplikace → vyhledejte SZIF → Úložiště → Vymazat mezipaměť.  
-        Poté zkuste aplikaci znovu otevřít a udělit jí potřebná oprávnění pro správné fungování.
+
 - Je potřeba mít v telefonu gyroskop?
 
 \-> není nutností, ale je doporučený; i bez něj lze pořizovat fotografie, včetně úkolových
+
+- Při otevření mob app se objeví nápis „Nedostatečná oprávnění“ a tlačítko „Udělit oprávnění“ nereaguje:
+  - Promazat cache (mezipaměť) aplikace : V Nastavení telefonu → Aplikace → vyhledejte SZIF → Úložiště → Vymazat mezipaměť.  
+        Poté zkuste aplikaci znovu otevřít a udělit jí potřebná oprávnění pro správné fungování.
 
 - Je potřeba mít neustále zapnutá mobilní data (internet)?
 
