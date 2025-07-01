@@ -105,7 +105,7 @@ Od 16.6.2025 Novinky k aplikaci (stručně):
 - Jak navést žadatele na Portál AMS:
   - Na stránkách SZIFu <https://szif.gov.cz/cs> -> záložka PORTÁLY SZIF -> Portál AMS + GTFoto
 
-- - - Zadají stejné přihlašovací údaje jako do Portálu farmáře
+    - Zadají stejné přihlašovací údaje jako do Portálu farmáře
 
 
 \- Notifikace na email:
@@ -211,7 +211,7 @@ _Odpověď: Kompas a gyroskop nejsou nutnou součástí výbavy telefonu, aplika
 
 - Je potřeba mít v telefonu gyroskop?
 
-\-> není nutností, ale je doporučený; i bez něj lze pořizovat fotografie, včetně úkolových
+  \-> není nutností, ale je doporučený; i bez něj lze pořizovat fotografie, včetně úkolových
 
 - Při otevření mob app se objeví nápis „Nedostatečná oprávnění“ a tlačítko „Udělit oprávnění“ nereaguje:
   - Promazat cache (mezipaměť) aplikace : V Nastavení telefonu → Aplikace → vyhledejte SZIF → Úložiště → Vymazat mezipaměť.  
@@ -219,23 +219,23 @@ _Odpověď: Kompas a gyroskop nejsou nutnou součástí výbavy telefonu, aplika
 
 - Je potřeba mít neustále zapnutá mobilní data (internet)?
 
-\-> pro synchronizaci dat mezi mobilem a Portálem AMS je nutné mobilní připojení (např. sync stavu úkolů, sync dat nebo odesílání úkolů na SZIF)
+  \-> pro synchronizaci dat mezi mobilem a Portálem AMS je nutné mobilní připojení (např. sync stavu úkolů, sync dat nebo odesílání úkolů na SZIF)
 
-\-> pro pořizování fotografií (úkolových i SF) v terénu ne, nutný není;
+  \-> pro pořizování fotografií (úkolových i SF) v terénu ne, nutný není;
 
 Data lze sync později, např. přes wi-fi v kanceláři
 
 - Značně kolísající a nesprávný azimut
 
-\-> kalibrace do 8 (týká se spíše androidu, u iOS pouze restart mob.tlf.)
+  \-> kalibrace do 8 (týká se spíše androidu, u iOS pouze restart mob.tlf.)
 
 Kompas mob.telefonu může být rušen kovovými objekty nebo magnety (např.pouzdro s magnetickým zavíráním)
 
 - Tlačítko “Odeslat na SZIF“
 
-\-> znamená odeslání splněného úkolu (s pořízenými požadavkovými fotografiemi) do Portálu AMS
+  \-> znamená odeslání splněného úkolu (s pořízenými požadavkovými fotografiemi) do Portálu AMS
 
-\-> úkol se stává historickým a z mob app zmizí
+  \-> úkol se stává historickým a z mob app zmizí
 
 - Synchronizace
   - malá – _využívá malé množství dat,_ sync informační hlášky a notifikace k úkolům
@@ -246,15 +246,15 @@ Kompas mob.telefonu může být rušen kovovými objekty nebo magnety (např.pou
     - Případ z Daktely – paní chtěla sync 4 SF, sync skončila na 38% a SF se jevila jako nesynchronizovaná – kontrolou přes Info Portal ale byly 4 SF vidět -> požádat, ať zkontrolují na Portálu AMS, zda tam SF vidí, pokud by neviděli, řešit dál…
 - Co se stane s daty, pokud mob app z mobilu smažu?
 
-\-> synchronizovaná data zůstanou na Portálu GTFoto. Dosud nesync data budou z telefonu smazána.
+  \-> synchronizovaná data zůstanou na Portálu GTFoto. Dosud nesync data budou z telefonu smazána.
 
 - Pokud je problém se sync, kdy zkouší sync na mob.datech i na Wi-Fi x-krát a stále to nejde
 
-\-> zkontrolovat Používání mobilních dat v Nastavení, musí být nastavena úroveň **Vysoká**
+  \-> zkontrolovat Používání mobilních dat v Nastavení, musí být nastavena úroveň **Vysoká**
 
 - Je třeba app aktualizovat? Jak na to ?
 
-\-> buď automaticky po nastavení v rámci systému
+  \-> buď automaticky po nastavení v rámci systému
 
 Nebo manuálně v obchodech Google Play či App Store
 
@@ -297,7 +297,3 @@ V některých případech se může stát, že žadatel dostane požadavek na sp
 **NÁSLEDNÉ AKTIVITY vs DODATEČNÉ DŮKAZY**
 
 I přes to, že se v obou případech jedná o aktivní zapojení žadatele do procesu vyhodnocování plnění podmínek, fakticky jde o dva rozdílné procesy. Zatímco následné aktivity reagují na **oranžový semafor**, dodatečné důkazy reagují na **semafor červený**. Není žádoucí, aby se procesy zaměňovaly, tedy aby na požadavek na úkol reagoval žadatel podáním dodatečného důkazu nebo naopak žadatel vyčkával na úkol v případě červeného semaforu. Takovéto záměny komplikují administrativu a prodlužují proces vyhodnocování podmínek i následnou administraci výplaty dotace.
-
-![]
-
-\- reaguje na oranžový semafor - reaguje na červený semafor
