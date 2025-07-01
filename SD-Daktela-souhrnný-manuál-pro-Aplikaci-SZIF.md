@@ -4,7 +4,7 @@
 
 - Infoportal slouží pro kontrolu **JI** žadatelů (během telfonního hovoru):
 
-<https://gtfoto.szif.gov.cz/_proreporty/info_portal/index.php>
+  <https://gtfoto.szif.gov.cz/_proreporty/info_portal/index.php>
 
 **Užitečné odkazy**
 
