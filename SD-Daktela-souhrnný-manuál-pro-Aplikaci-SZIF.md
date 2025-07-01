@@ -125,11 +125,11 @@ Od 16.6.2025 Novinky k aplikaci (stručně):
 
 - **My**, jako GTFoto, nemáme možnost úkol nijak doplňovat
 - Na **iPhone**, když např. **zlobí azimut**, nepomůže ani kalibrace do 8, ale **pouze vypnutí a zapnutí** mobilu rekalibruje ten magnetometr v něm.
-- Android – když telefon **nepodporuje kompas a gyroskop** / Problém s kalibrací magnetometru - tak automaticky nabízí možnost popření azimutu, takže lze fotit i jiným směrem.
+- Android – když telefon **nepodporuje kompas a gyroskop** / **Problém s kalibrací magnetometru** - tak automaticky nabízí možnost popření azimutu, takže lze fotit i jiným směrem.
 
-Případ žadatele z daktely, kdy po všech pokusech nešlo kalibrovat:
+  Případ žadatele z daktely, kdy po všech pokusech nešlo kalibrovat:
 
-- Mobil měl zkalibrovaný, dělal osmičky, semafor zelený, spárování ok, signál ok a telefon taky. Stačilo to párkrát vypnout a zapnout + počkat na místě bez pohybu a bylo ok.
+  - Mobil měl zkalibrovaný, dělal osmičky, semafor zelený, spárování ok, signál ok a telefon taky. Stačilo to párkrát vypnout a zapnout + počkat na místě bez pohybu a bylo ok.
 
 \-> chtít informaci o výrobci a modelu telefonu, kterého se to týká.
 
