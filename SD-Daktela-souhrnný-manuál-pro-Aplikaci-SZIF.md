@@ -105,11 +105,8 @@ Od 16.6.2025 Novinky k aplikaci (stručně):
 - Jak navést žadatele na Portál AMS:
   - Na stránkách SZIFu <https://szif.gov.cz/cs> -> záložka PORTÁLY SZIF -> Portál AMS + GTFoto
 
-![C:\Users\Snímek obrazovky 2025-06-24 103057.png](data:image)
-
 - - - Zadají stejné přihlašovací údaje jako do Portálu farmáře
 
-![C:Snímek obrazovky 2025-06-24 103241.png](data:image)
 
 \- Notifikace na email:
   - (info od p.Vlosinského #506)
@@ -124,7 +121,7 @@ Od 16.6.2025 Novinky k aplikaci (stručně):
   - Focení dle požadavku = navigace na bod focení, jen není vidět podkladová mapa, vše ostatní funguje (azimut, …)
 - **“Přesnost“** - v atributech fotografií
 
-\= je odhad GPS (jestli telefon ví, kde právě je, jestli není ztracen), nesouvisí s bodem focení
+  - \= je odhad GPS (jestli telefon ví, kde právě je, jestli není ztracen), nesouvisí s bodem focení
 
 - **My**, jako GTFoto, nemáme možnost úkol nijak doplňovat
 - Na **iPhone**, když např. **zlobí azimut**, nepomůže ani kalibrace do 8, ale **pouze vypnutí a zapnutí** mobilu rekalibruje ten magnetometr v něm.
