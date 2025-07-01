@@ -154,8 +154,8 @@ _(z našich údajů se nejčasteji vyskytuje u telefonů značky: Doogee, Samsun
    “error_code“:-1 -> znamená OK
 
 - Dotaz na **DF = dokladové fotografie**, proč nemají souřadnice
-  - technicky v databázi souřadnice jsou, ale nemusí být správné.. a hlavně se nikde nezobrazují.. to je princip toho, že to je ta dokladová fotografie
   - pokud místo Samostatných fotografií pořídí žadatel DF, musí jít a znovu nafotit SF! Jako důkazní musí pořídit SF, DF nenesou info o poloze.
+  - technicky v databázi souřadnice jsou, ale nemusí být správné.. a hlavně se nikde nezobrazují.. to je princip toho, že to je ta dokladová fotografie
 - Nelze odeslat úkol na SZIF z mob app -> ověřit, zda má na Porátlu AMS povoleno odesílání na SZIF (v Zařízení -> v menu pod ikonou vedle svého jména/JI) a zároveň zkusit provést Synchronizaci, jestli funguje; pokud ano, může odeslat úkol z Portálu AMS.
 - Problém se směrem focení (=azimut) a polohou:
   - Směr lze vyřešit popřením azimutu.
@@ -170,7 +170,7 @@ _(z našich údajů se nejčasteji vyskytuje u telefonů značky: Doogee, Samsun
   - Takže je vhodné se na tohle zeptat, jestli používají soukromé mobilní zařízení a síť + jestli nemají VPN či Firewall. V tabulce s audity jde potom vyhledat pomocí identifikace uživatele nebo uuid zařízení kdy a jak docházelo k pokusům o komunikaci se serverem/aplikací.
 
 - Pořízení fotografie pod jiným účte, než původně chtěl -> musí se to předat na SZIF, oni rozhodnou a upozornit uživatele, že to pravděpodobně bude muset nafotit znovu
-- Pořídit fotografii – není schopno určit lokalitu – může být tlf se špatným lokačním čipem, nebo krytem, který omezuje určení polohy, vedení vysokého napětí, …
+- Pořídit fotografii – zařízení není schopno určit lokalitu –> může být tlf se špatným lokačním čipem, nebo krytem, který omezuje určení polohy, vedení vysokého napětí, …
 - V případě, že budou chtít změnit termín splnění -> lze řešit přes tlačítko „Žádost o kontakt“ nebo do poznámky daného hovoru v issue zapsat info o JI, jaký úkol a označit pana Tomana ze SZIFu: @TomanV
 - Žadatel zaslal žádost o zpětné kontaktování, ale nikdo mě nekontaktoval –> zkontrolovat v databázi – Pavel B. nebo Lukáš.
 
