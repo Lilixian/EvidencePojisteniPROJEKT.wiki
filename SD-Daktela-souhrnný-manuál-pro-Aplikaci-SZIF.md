@@ -149,9 +149,9 @@ _(z našich údajů se nejčasteji vyskytuje u telefonů značky: Doogee, Samsun
 - Offline mapy nefungují -> vymazat a zkusit znovu stáhnout.
 - Kontrola logů (zařízení)
 
-“status“:“ok“ -> znamená, že je to v pořádku
+   “status“:“ok“ -> znamená, že je to v pořádku
 
-“error_code“:-1 -> znamená OK
+   “error_code“:-1 -> znamená OK
 
 - Dotaz na **DF = dokladové fotografie**, proč nemají souřadnice
   - technicky v databázi souřadnice jsou, ale nemusí být správné.. a hlavně se nikde nezobrazují.. to je princip toho, že to je ta dokladová fotografie
