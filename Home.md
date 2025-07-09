@@ -7,4 +7,4 @@
 
 ## Skripty pro videonávody
 
-- [Skript pro vytvoření hlasu k videonávodu](https://github.com/Lilixian/EvidencePojisteniPROJEKT/wiki/Infolinka)
+- [Skript pro vytvoření hlasu k videonávodu](https://github.com/Lilixian/EvidencePojisteniPROJEKT/wiki/Skript-pro-vytvo%C5%99en%C3%AD-hlasu-pro-videon%C3%A1vody)
