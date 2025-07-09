@@ -69,6 +69,10 @@ if __name__ == "__main__":
 
 ```
 
+**CZ verze:**
+
+   - cs-CZ-AntoninNeural
+
 
 **ENG verze:**
 
