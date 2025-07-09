@@ -1,11 +1,6 @@
-V Terminálu při novém spuštění zadat cestu ke složce:
- 
-   _cd "C:\Users\...\Projekt1_cz"_ 
+### Skript vytvoření hlasu pro videonávody
 
--> poté příkaz pro uložení výstupu do dané složky: 
-
-   _py projekt.py_
-
+***
 
 ```markdown
 ```python
@@ -69,12 +64,24 @@ if __name__ == "__main__":
 
 ```
 
-**CZ verze:**
+***
+
+V Terminálu při novém spuštění zadat cestu ke složce:
+ 
+   _cd "C:\Users\...\Projekt1_cz"_ 
+
+-> poté příkaz pro uložení výstupu do dané složky: 
+
+   _py projekt.py_
+
+
+
+**CZ hlas:**
 
    - cs-CZ-AntoninNeural
 
 
-**ENG verze:**
+**ENG hlas:**
 
    - communicate = edge_tts.Communicate(text, "en-US-GuyNeural", rate="-12%")
 
@@ -89,7 +96,7 @@ Alternativní anglické hlasy:
        - en-GB-SoniaNeural – žena, britská angličtina
 
 
-**DE verze:**
+**DE hlas:**
 
    - communicate = edge_tts.Communicate(text, "de-DE-KatjaNeural", rate="-12%")
 
@@ -98,5 +105,7 @@ Alternativní německé hlasy:
        - de-DE-ConradNeural – mužský hlas
 
        - de-DE-KatjaNeural – ženský hlas
+
+
 
 
